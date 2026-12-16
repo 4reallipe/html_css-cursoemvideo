@@ -34,10 +34,4 @@ HTML-CSS/
 
 ---
 
-## 🎓 Curso
-
-Estudos baseados no curso de HTML5 e CSS3 do [Curso em Vídeo](https://www.cursoemvideo.com/), ministrado por Gustavo Guanabara.
-
----
-
 📌 Repositório de estudos, atualizado conforme avanço no curso.
